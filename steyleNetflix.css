@@ -1,0 +1,329 @@
+* {
+    padding: 0;
+    margin: 0;
+    font-family: sans-serif;
+   
+}
+
+nav{
+    position: relative;
+    display: block;
+    padding: 0;
+    margin: 0;
+    overflow: hidden;
+    background: yellow;
+    color: gray;
+    margin-right: 80px;
+    background: rgb(0, 0, 0);
+   
+}
+
+
+#logo{
+    float: left;
+    color: red;
+    font-size: 100px;
+}
+
+select{
+    margin-top: 50px;
+    margin-right: 10px;
+    padding: 10px 30px 10px 20px;
+    border-radius: 30px;
+    font-size: 20px;
+    background-color: black;
+    color: white;
+}
+.buttonentrar {
+    float: right;
+    background: white;
+    margin-top: 50px ;
+    margin-right: 20px;
+    padding: 10px 20px ;
+    border-radius: 30px;
+    color: black;
+    font-size: 20px;
+
+}
+.direita{
+    float: right;
+}
+.ulnav{
+    
+    display: inline;
+    list-style-type: none;
+}
+
+
+
+
+
+#nav {
+    text-transform: uppercase;
+    font-weight: 900;
+    display: inline;
+    overflow: hidden;
+}
+
+
+body {
+    
+    background: rgb(0, 0, 0);
+     margin-left: 30px;
+}
+h1 {
+    font-size: 60px;
+}
+
+p1 {
+    font-size: 20px;
+    
+}
+
+.corpo {
+    color: white;
+    width: 95%;
+    height: 700px;
+    border-radius: 20px;
+    background-image: url(https://assets.nflxext.com/ffe/siteui/vlv3/bd274f9d-288c-4bf0-aff6-0409393fb99d/web_tall_panel/BR-pt-20250203-TRIFECTA-perspective_e0750624-1aeb-462e-aba2-3a60fd1aeff0_large.jpg) ;
+    background-position: center center;
+    border: 2px solid white;
+    
+    
+}
+.bannerprincipal
+{
+    display: block;
+    padding: 200px 630px 200px 630px; 
+    text-align: center;
+}
+.divvamosla{
+    margin-top: 100px;
+}
+
+
+
+.email{
+    color: white;
+    padding: 15px 80px;
+    font-size: 20px;
+    border-radius: 30px;
+    background-color: rgb(43, 43, 43);
+    
+    
+}
+.vamosla {
+    color: white;
+    font-size:x-large;
+    background: red;
+    padding: 15px 20px;
+    border-radius: 30px;
+    border: 0;
+    margin-left: 10px;
+
+
+}
+.bannerAbaixoDaImagem{
+    display: block;
+    padding: 25px 25px;
+    background-color: rgba(255, 255, 255, 0.308);
+    border-radius: 30px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    margin-left: 100px;
+    margin-right: 200px;
+    color: white; 
+    font-size: 25px;
+    white-space: nowrap;
+}
+.bannerAbaixoDaImagem:hover
+{
+    -ms-transform: scale(1.03);
+    transform: scale(1.03);
+    transition: .4s ease; /*Tempo de transicao*/
+}
+
+.filmesde1a10{
+    margin: 10px 0px 20px 100px;
+    padding: 0;
+    max-width: 1785px;
+    max-height: 500px;
+    width: 1785px;
+    height: 500px;
+}
+.grid{
+    overflow-x: auto;
+    white-space: nowrap;;
+}
+.grid .col{
+
+background-position: center center;
+border-radius: 30px;
+width: 200px;
+height: 350px;   
+margin: 10px 0 50px 80px;
+display: inline-block;
+}
+.grid .col a{
+    display: block;
+    border-radius: 30px;
+    width: 200px;
+    height: 350px;  
+    position: absolute;
+    
+    color: white;
+    text-align:center;
+    font-size: 30px;
+}
+.grid .col a:hover{
+    box-shadow: 0px 0px 10px 10px rgb(255, 255, 255, 0.5 ); 
+/* 1° é direita esquerda(no + ou -), 2° cima e baixo, 
+3° esfumaçado, 4° todos os lados, como se fosse uma borda */
+}
+#filme1{
+        background-image: url(https://occ-0-267-420.1.nflxso.net/dnm/api/v6/-klpX4b1RECP-oGX3Uvz90PrgHE/AAAABQ61rNeFg5vp76Qbq-Pi_eHoExVXMHCDJJyVYlgtMq2bYueC9xZq0L4v26SIkqeut6PAxgXR-DaED_ppkIBMW-8g9v-qlMn0g0fQVIm_iGoSSgHsuTMhuKUwyo8_NYQWXn8jZlBH2e2iP8_6EjidiOtVR5LhqIDcg_HdXKhhXdcEpBo25lSBdRSKa-5DE1ihp4G1FKy-3FMkUwAo.webp?r=c99&quot;);
+        background-size: 200px 350px;
+
+    /* (fill) amassa a imagem pra caber, 
+(contain) contem a imagem ate ela caber
+e (cover( ele vai colocar a imagem de forma inteligente dentro do objeto*/      
+}
+#filme2{
+    background-image: url(round6.jpg);
+    background-size: 200px 350px;
+    
+}
+#filme3{
+    background-image: url(round6.jpg);
+    background-size: 200px 350px;
+    
+}
+#filme4{
+    background-image: url(round6.jpg);
+    background-size: 200px 350px;
+    
+}
+#filme5{
+    background-image: url(round6.jpg);
+    background-size: 200px 350px;
+    
+}
+#filme6{
+    background-image: url(round6.jpg);
+    background-size: 200px 350px;
+    
+}
+#filme7{
+    background-image: url(round6.jpg);
+    background-size: 200px 350px;
+    
+}#filme8{
+    background-image: url(round6.jpg);
+    background-size: 200px 350px;
+    
+}#filme9{
+    background-image: url(round6.jpg);
+    background-size: 200px 350px;
+    
+}#filme10{
+    background-image: url(round6.jpg);
+    background-size: 200px 350px;
+    
+}
+
+.maismotivos{
+    margin: 10px 0px 20px 100px;
+    width: 1785px;
+    height: 300px;
+}
+h2{
+    font-size: 50px;
+    color: white;
+    font-weight: 900;
+}
+.mmul{
+    margin-top: 20px ;
+}
+.mmli{
+background-color: rgb(43, 43, 43);;
+border: 5px solid rgb(100, 100, 100);
+    margin-left: 20px;
+    border-radius: 30px;
+    display: inline-block;
+    width: 20%;
+    height: 180px;
+}
+.mmli p{
+    text-indent: 25px; /*Coloca a distancia do Inicio do Paragrafo do texto*/
+    color: white;
+    padding: 10px;
+}
+
+.mmimg{
+    width: 50px;
+    height: 50px;
+    margin-top: 85px;
+    margin-right: 10px;
+    position: relative;
+    float: right ;
+     
+}
+.divclassperguntas{
+    margin-top: 20px;
+    border-radius: 30px;
+    margin-left:100px;
+    width: 1800px;
+    height: 80px;
+    background-color: rgb(43, 43, 43);;
+    color: white;
+
+}
+
+.divclassperguntas p{
+    display: block;
+    padding-top:30px ;
+    margin-left: 80px;
+    font-size: 20px;
+    width: 1500px;
+    
+}
+
+.divclassperguntas:hover{
+    background-color:  rgb(255, 255, 255, 0.5 ); 
+    transition: 0.5s;
+    opacity: 0.8;
+}
+.email2{
+    color: white;
+    display: block;
+    width: 1500px;
+    text-align: center;
+    margin-left: 200px;
+}
+.pf1{
+    font-size: 25px;
+    margin-bottom: 50px;
+}
+.pf1 a{
+    color: white;
+}
+footer{
+    margin-top: 50px;
+    margin-left: 100PX;
+    color: white;
+    font-size: 20px;
+}
+table{
+border-collapse: collapse;
+width: 100%;
+text-align: left;
+}
+table, table td, table th{
+ /*   border: 1px solid #ccc;*//*Borda da tabela*/
+    padding: 5px;
+
+}
+#fim {
+    margin-top: 30px;
+    margin-bottom: 80px;
+}
